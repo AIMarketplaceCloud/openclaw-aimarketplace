@@ -1,0 +1,44 @@
+{
+  "id": "aimarketplace",
+  "name": "AI Marketplace",
+  "description": "AI Marketplace model provider: ordinary and abliterated open-weights models with one key",
+  "providers": [
+    "aimarketplace"
+  ],
+  "providerNames": {
+    "aimarketplace": "AI Marketplace"
+  },
+  "setup": {
+    "providers": [
+      {
+        "id": "aimarketplace",
+        "envVars": [
+          "AIMARKETPLACE_API_KEY"
+        ]
+      }
+    ]
+  },
+  "modelCatalog": {
+    "discovery": {
+      "aimarketplace": "refreshable"
+    }
+  },
+  "providerAuthChoices": [
+    {
+      "provider": "aimarketplace",
+      "method": "api-key",
+      "choiceId": "aimarketplace-api-key",
+      "choiceLabel": "AI Marketplace API key",
+      "groupId": "aimarketplace",
+      "groupLabel": "AI Marketplace",
+      "optionKey": "aimarketplaceApiKey",
+      "cliFlag": "--aimarketplace-api-key",
+      "cliOption": "--aimarketplace-api-key <key>",
+      "cliDescription": "AI Marketplace API key"
+    }
+  ],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}
